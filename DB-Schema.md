@@ -1,4 +1,62 @@
+# Users Table
+| Column Name     | Data Type | Details                   |
+|-----------------|-----------|---------------------------|
+| Id              | Integer   | Not Null                  |
+| Username        | String    | Not Null, Indexed, Unique |
+| Email           | String    | Not Null, Indexed, Unique |
+| Password Digest | String    | Not Null                  |
+| Session Token   | String    | Not Null, Unique          |
+| Created At      | Datetime  | Not Null                  |
+| Updated At      | Datetime  | Not null                  |
 
-[https://gyazo.com/b84633e9f3afde269c3e3fb0a1ae94ef](https://gyazo.com/b84633e9f3afde269c3e3fb0a1ae94ef)]
+Index on Username 
 
-[https://gyazo.com/ebd01b9157bcea2e9abee5a97f2f574a](https://gyazo.com/ebd01b9157bcea2e9abee5a97f2f574a)
+Index on Email 
+
+# Videos Table
+| Column Name | Data Type | Details           |
+|-------------|-----------|-------------------|
+| Id          | Integer   | Not Null          |
+| Title       | String    | Not Null, Indexed |
+| Time        | Datetime  | Not Null          |
+
+Index on Title 
+
+# Genres Table
+| Column Name | Data Type | Details          |
+|-------------|-----------|------------------|
+| Id          | Integer   | Not Null         |
+| Genre       | String    | Not Null, Unique |
+
+# Genre Video Joins Tables 
+
+
+| Column Name | Data Type | Details          |
+|-------------|-----------|------------------|
+| Id          | Integer   | Not Null         |
+| Video Id    | Integer   | Not Null, Unique |
+| Genre Id    | Integer   | Not Null, Unique |
+
+Video Id references Videos
+
+Genre Id references Genres
+
+
+# MyList Table
+
+| Column Name | Data Type | Details               |
+|-------------|-----------|-----------------------|
+| Id          | Integer   | Not Null              |
+| User Id     | Integer   | Not Null, Foreign Key |
+
+User Id references Users
+
+
+
+# MyList Videos Joins Table
+| Column Name | Data Type | Details               |
+|-------------|-----------|-----------------------|
+| Id          | Integer   | Not Null              |
+| My List Id  | Integer   | Not Null, Foreign Key |
+| Video Id    | Integer   | Not Null, Foreign Key |
+

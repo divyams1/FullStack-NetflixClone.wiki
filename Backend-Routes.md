@@ -24,6 +24,6 @@
 
 
 # MyList 
-POST api/mylist -- create a myList 
-PATCH api/mylist -- update/edit a myList 
-GET api/mylist -- fetch a myList 
+* POST api/mylist -- create a myList 
+* PATCH api/mylist -- update/edit a myList 
+* GET api/mylist -- fetch a myList 

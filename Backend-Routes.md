@@ -20,4 +20,10 @@
 * POST api/genres -- add a genre
 * PATCH api/genres/:id -- update a genre
 * GET api/genres/:id -- return a genre
-* 
+* DELETE api/genres/:id -- delete a genre 
+
+
+# MyList 
+POST api/mylist -- create a myList 
+PATCH api/mylist -- update/edit a myList 
+GET api/mylist -- fetch a myList 
